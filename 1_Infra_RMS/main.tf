@@ -47,8 +47,7 @@ module "container_iam_policy" {
   display_name           = "${var.display_name_prefix}_container_iam_policy"
   description    = "${var.component_description} - IAM Policy"
   statements     = [
-    "Allow dynamic-group id ${module.container_dynamic_group.id} to read repos in compartment id ${var.compartment_ocid}",
-    "ALLOW dynamic-group id ${module.container_dynamic_group.id} to manage all-resources in compartment id ${var.compartment_ocid}"
+    "Allow dynamic-group id ${module.container_dynamic_group.id} to read repos in compartment id ${var.compartment_ocid}"
   ]
 }
 
